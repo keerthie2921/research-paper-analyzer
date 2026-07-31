@@ -1,0 +1,6 @@
+{
+  "name": "ResearchPilot AI",
+  "description": "Analyze research papers in minutes with AI. Simple summaries, important insights, explanations, and downloadable reports for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
